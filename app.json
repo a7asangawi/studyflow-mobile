@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "StudyFlow",
+    "slug": "studyflow-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#10233F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.studyflow.student"
+    },
+    "android": {
+      "package": "com.studyflow.student",
+      "adaptiveIcon": {
+        "backgroundColor": "#10233F"
+      }
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}
